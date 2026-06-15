@@ -21,3 +21,6 @@ ClassSeat는 수업 유형, 졸림 정도, 집중 필요도, 교수님 시선 �
 
 ```bash
 docker compose up --build -d
+
+기본 실행 방법은 Docker Compose를 사용한다.
+단, 일부 EC2 환경에서 Docker Compose가 지원되지 않을 경우 Docker 명령어로 직접 실행할 수 있다.
